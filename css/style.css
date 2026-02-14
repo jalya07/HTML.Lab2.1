@@ -1,0 +1,154 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Section START */
+#start {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 80px;
+    position: relative;
+}
+
+.start-right {
+    position: relative;
+}
+
+.start-right-color {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border-radius: 50%;
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    z-index: -1;
+}
+
+.start-right-emoji i {
+    font-size: 60px;
+    color: #333;
+}
+
+.start-left {
+    position: absolute;
+    right: 50%;
+    top: 0;
+}
+
+.start-left h3 {
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: #555;
+}
+
+/* PRODUCT SECTION */
+#product {
+    position: relative;
+    padding: 60px 80px;
+}
+
+.product-image {
+    position: relative;
+}
+
+.product-image h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.product-image p {
+    position: absolute;
+    top: 60px;
+    font-size: 18px;
+    color: #777;
+}
+
+.product-image h3 {
+    position: absolute;
+    top: 90px;
+    font-size: 24px;
+    color: #000;
+}
+
+.product-image img {
+    width: 400px;
+    position: absolute;
+    top: 150px;
+}
+
+/* PRODUCT EXPLANATION */
+.product-explanation {
+    display: flex;
+    position: absolute;
+    left: 40%;
+    top: 150px;
+    max-width: 400px;
+}
+
+.product-expalnation-text p {
+    line-height: 1.6;
+    color: #444;
+}
+
+.product-explanation-assessment {
+    position: absolute;
+    left: 0;
+    top: 120px;
+}
+
+.product-explanation-assessment p {
+    color: greenyellow;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.product-explanation-assessment i {
+    color: gold;
+    margin-right: 3px;
+}
+
+/* BUTTON SECTION */
+#button {
+    position: relative;
+    margin-top: 500px;
+    padding: 40px 80px;
+}
+
+.button-cart button {
+    position: absolute;
+    top: 200px;
+    left: 60%;
+    padding: 18px 30px;
+    font-size: 16px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button-cart button:hover {
+    transform: scale(1.05);
+}
+
+.button-text {
+    position: absolute;
+    top: 170px;
+}
+
+.button-text h5 {
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.button-text h3 {
+    color: blue;
+    letter-spacing: 1px;
+}
